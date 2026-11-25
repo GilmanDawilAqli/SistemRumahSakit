@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SistemRumahSakit.vcxproj" Id="25d17336-c3e1-4100-b608-888330c9cf00">
+    <Platform Solution="Debug|x86" Project="x64" />
+  </Project>
+</Solution>
